@@ -23,8 +23,8 @@ The app accepts uploads up to 25 MB. Decompressed log content is capped at 100 M
 
 ## Example files
 
-- `sample_before.log` - synthetic Apache access log with 10,383 lines, including 5xx spikes and SLO pressure.
-- `logdetective-report.pdf` - PDF report generated from that log with a `500ms` SLO.
+- `Example/sample_before.log` - synthetic Apache access log with 10,383 lines, including 5xx spikes and SLO pressure.
+- `Example/logdetective-report.pdf` - PDF report generated from that log with a `500ms` SLO.
 
 ## Deploy on Render
 
