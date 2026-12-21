@@ -66,3 +66,7 @@ python sprint_count.py .
 ```
 
 `PyLog.py` must stay within the 300-line limit reported by `sprint_count.py`; tests and docs do not count toward it.
+
+## AI Usage
+
+I took AI help to add the PDF export feature and to generate test cases for this project.
