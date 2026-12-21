@@ -19,6 +19,8 @@ Open http://localhost:5000.
 
 Upload a `.log`, `.txt`, or `.gz` access-log file. Choose the response-time unit used by your log (`s`, `ms`, or `us`). The optional SLO accepts values such as `500ms` or `1.5s`. Under **Output**, pick **HTML** for the on-page report or **PDF** to download a PDF report.
 
+The app accepts uploads up to 25 MB. Uploaded files are processed in a temporary file and deleted after analysis; reports are not stored. Use sanitized or synthetic logs for public demos because access logs can contain IP addresses, URLs, and other sensitive information.
+
 ## Example files
 
 - `Example/sample_before.log` - synthetic Apache access log with 10,383 lines, including 5xx spikes and SLO pressure.
