@@ -21,7 +21,7 @@ def test_readme_and_requirements_match_app():
     reqs = (root / "requirements.txt").read_text(encoding="utf-8")
     assert "logdetective_web.py" not in readme
     assert "PyLog.py" in readme
-    assert "gunicorn PyLog:app" in readme
+    assert "Deploy on Render" not in readme
     assert "reportlab" in reqs.lower()
 
 
